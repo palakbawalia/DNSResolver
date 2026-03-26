@@ -1,0 +1,18 @@
+
+=== DNS Resolution Run: 2026-03-26 14:33:55 ===
+[FAST] www.wikipedia.org -> 103.102.166.224 | 30ms | 2026-03-26 14:33:55
+[FAST] www.google.com -> 142.251.157.119 | 39ms | 2026-03-26 14:33:55
+[FAST] www.cloudflare.com -> 104.16.123.96 | 31ms | 2026-03-26 14:33:55
+[MODERATE] www.github.com -> 20.207.73.82 | 250ms | 2026-03-26 14:33:55
+[MODERATE] www.stackoverflow.com -> 198.252.206.1 | 265ms | 2026-03-26 14:33:55
+[MODERATE] www.amazon.com -> 13.224.164.149 | 267ms | 2026-03-26 14:33:55
+[MODERATE] www.microsoft.com -> 23.50.14.43 | 270ms | 2026-03-26 14:33:55
+[MODERATE] www.akamai.com -> 23.200.216.64 | 278ms | 2026-03-26 14:33:55
+[MODERATE] www.netflix.com -> 44.234.232.238 | 279ms | 2026-03-26 14:33:55
+[FAILED] www.invalid-fake-domain-123.com | No such host is known (www.invalid-fake-domain-123.com) | 2026-03-26 14:33:55
+
+========== ALERT SUMMARY ==========
+FAILED (1 domains):
+   -> www.invalid-fake-domain-123.com (No such host)
+====================================
+Results saved to dns_log.txt
